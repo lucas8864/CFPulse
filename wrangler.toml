@@ -1,0 +1,17 @@
+name = "cfpulse"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# Plaintext variables (UUID should be a Secret instead, see README):
+#   npx wrangler secret put UUID
+[vars]
+# DOMAIN = "node.example.com"   # optional; defaults to the request host
+WSPATH = "/"
+# SUB_PATH = "/<random>"  # optional public alias path; only works when panel enables public alias. Default subscription is hidden /<UUID>/sub
+# XHTTPPATH = "/xhttp"          # xhttp transport path (enable in panel)
+# CFIP_COUNT = "299"             # preferred-IP nodes in subscription, 0 = off
+
+# KV for admin config (create: npx wrangler kv namespace create KV)
+# [[kv_namespaces]]
+# binding = "KV"
+# id = "<your-kv-namespace-id>"
